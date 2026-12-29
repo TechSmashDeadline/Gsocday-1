@@ -9,3 +9,4 @@ class Student:
 
 student = Student("Kushagra", "Cybersecurity")
 student.display()
+print("Preparing for GSoC 2027")
